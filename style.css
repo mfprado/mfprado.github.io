@@ -8,6 +8,7 @@
   --ink: #000000;          /* black pen, and the typed text */
   --ink-soft: #555555;     /* typed text, second level */
   --code-bg: #f2f3f5;
+  --note-bg: #ffe3c2;       /* soft orange, only for the AI translation note */
 
   --font: 'IBM Plex Mono', ui-monospace, Menlo, monospace;
 
@@ -231,13 +232,10 @@ h1 {
 
 /* Spanish pages Maria has not reviewed yet */
 .translation-note {
-  margin: 0 0 48px;
-  color: var(--ink-soft);
-  font-style: italic;
-}
-
-.title-block + .translation-note {
-  margin-top: 24px;
+  margin: 24px 0;
+  padding: 10px 16px;
+  background: var(--note-bg);
+  font-size: 0.9rem;
 }
 
 .translation-note a {

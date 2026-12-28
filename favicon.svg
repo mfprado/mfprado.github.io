@@ -1,1 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" fill="#fff"/><path d="M9 21 C 8 13, 14 8, 19 10 S 25 19, 18 23 S 9 24, 11 16" fill="none" stroke="#000" stroke-width="2.6" stroke-linecap="round"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- A sheet of paper with lines written in black pen -->
+  <path d="M5 2.2 C 12 1.6, 20 2.3, 27 1.9 C 27.5 11, 26.8 21, 27.2 30 C 19 30.4, 12 29.7, 4.9 30.1 C 4.5 21, 5.3 11, 5 2.2 Z"
+    fill="#fff" stroke="#000" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M9.5 9.2 C 13 8.4, 18 9.6, 22.5 8.8 M9.5 15.7 C 14 16.5, 18 15.1, 22.5 15.9 M9.5 22.4 C 12 21.7, 14.5 22.8, 17.5 22.2"
+    fill="none" stroke="#000" stroke-width="2.4" stroke-linecap="round"/>
+</svg>
