@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Notes from the Week My Team and I Adopted AI Together | Maria Prado</title>
+    <meta name="description" content="How we went from each of us trying AI alone to a shared way of working, in five days" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="alternate" hreflang="es" href="/es/posts/unhack-week-ai-onboarding/" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div class="desk">
+<aside class="desk-index" aria-label="All notes"><div class="desk-index-inner"><ul><li><a href="/posts/how-this-blog-started/"><span class="desk-date"></span>Why I&#x27;m Starting This Blog</a></li><li><a href="/posts/open-source-modular-furniture/"><span class="desk-date">Oct 2026</span>Open source modular furniture</a></li><li><a href="/posts/preparing-the-multi-agent-talk/"><span class="desk-date">Oct 2026</span>What Overengineering a Multi-Agent Workshop Taught Me</a></li><li><a href="/posts/teaching-friends-to-work-with-agents/"><span class="desk-date">Jun 2026</span>Teaching my non technical friends to work with agents</a></li><li aria-current="page"><a href="/posts/unhack-week-ai-onboarding/"><span class="desk-date">Apr 2026</span>Notes from the Week My Team and I Adopted AI Together</a></li></ul></div></aside>
+    <main class="sheet">
+      <header class="sheet-head">
+        <nav class="menu" aria-label="Main">
+<a href="/" aria-current="page">notes<svg class="pen-circle" viewBox="0 0 120 44" preserveAspectRatio="none" aria-hidden="true"><path d="M18 30 C 4 20, 22 5, 62 4 S 120 10, 114 25 S 72 43, 40 40 S 6 31, 24 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg></a>
+<a href="/about/">about</a>
+<a href="/lately/">lately</a>
+<span class="menu-gap" aria-hidden="true"></span>
+<a href="https://github.com/mfprado">github</a>
+<a href="https://www.linkedin.com/in/pradomflorencia/">linkedin</a>
+        </nav>
+        <nav class="lang-switch" aria-label="Language"><a href="#" aria-current="true" lang="en">english<svg class="pen-circle" viewBox="0 0 120 44" preserveAspectRatio="none" aria-hidden="true"><path d="M18 30 C 4 20, 22 5, 62 4 S 120 10, 114 25 S 72 43, 40 40 S 6 31, 24 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg></a><a href="/es/posts/unhack-week-ai-onboarding/" hreflang="es" lang="es">español<svg class="flag" width="18" height="12" viewBox="0 0 18 12" aria-hidden="true"><rect width="18" height="12" fill="#ffffff"/><rect width="18" height="4" fill="#74acdf"/><rect y="8" width="18" height="4" fill="#74acdf"/><circle cx="9" cy="6" r="1.4" fill="#f6b40e"/><rect x="0.25" y="0.25" width="17.5" height="11.5" fill="none" stroke="#000" stroke-width="0.5"/></svg></a></nav>
+      </header>
+<div class="title-block"><h1>Notes from the Week My Team and I Adopted AI Together</h1><svg class="pen-underline" viewBox="0 0 300 14" preserveAspectRatio="none" aria-hidden="true"><path d="M3 9 C 42 5, 86 11, 134 7 S 228 3, 297 8" pathLength="1" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></div><p class="post-subtitle">How we went from each of us trying AI alone to a shared way of working, in five days</p><p class="post-meta"><span><time datetime="2026-04">Apr 2026</time></span><span>adoption, agents, teaching</span></p><article class="prose"><p>During 2025 my team started really using AI in our day to day work. But everyone was playing
+on their own, and we needed a way to collaborate. That is where the idea for this week came
+from.</p>
+<p>In April 2026 I put together a five day program for my data engineering team: eight people
+exploring AI workflows for our own work. By Friday every engineer had built something real,
+we had a shared place for our tools that we now use daily, and the team had a set of
+principles that came out of the week itself.</p>
+<p>What I valued most wasn't the output. It was seeing how each person's knowledge grew and,
+as a consequence, once we were all aligned, how the team brain grew even more. I could feel
+the team believing in the same vision and adopting a new way of working. We shared what we
+were learning all through the week. Friction that feels isolating when you're alone became
+something we all worked on fixing together.</p>
+<h2>The week at a glance</h2>
+<ul>
+<li><strong>Day 1, jump in</strong><ul>
+<li>Everyone ran the agent pipeline: from a ticket in our real backlog to a pull request
+  created and reviewed by agents (this was the hook)</li>
+<li>I shared three things with the team: a repository for building our context, our
+  automations and our day to day work; a marketplace to find and install some tools;
+  and a small website with the plan and resources for the week. People started
+  exploring them right away</li>
+</ul>
+</li>
+<li><strong>Day 2, explore</strong><ul>
+<li>Everyone kept exploring and testing what I had put in the repository and the
+  marketplace: early examples of skills and other automations we might need</li>
+<li>A lightning talk on a skill for tuning data monitors showed how to design a good one</li>
+<li>As a team, we discussed on flow charts how we work in each of our roles, like being
+  on call or maintaining our data products, and where AI could help</li>
+</ul>
+</li>
+<li><strong>Day 3, build</strong><ul>
+<li>Everyone improved those examples, created their own automations (skills, hooks,
+  configuration files or anything else), or kept reading and exploring around AI,
+  encouraged by the previous days</li>
+<li>Then we talked about friction with adopting AI in general: what still didn't work the
+  way we wanted, what context was missing, and what was still faster by hand</li>
+</ul>
+</li>
+<li><strong>Day 4, own it</strong><ul>
+<li>We started acting on what came up in the friction discussion. They were real problems
+  we all recognized, so we cared about solving them for each other, not only for
+  ourselves</li>
+<li>Each of us started preparing what to share the next day</li>
+</ul>
+</li>
+<li><strong>Day 5, show and tell</strong><ul>
+<li>Everyone demoed something they learned or built during the week, even our manager</li>
+<li>We closed with a retro</li>
+</ul>
+</li>
+</ul>
+<p>Each day had a few sessions, each with an intention: a hands on session to start the day's
+theme, time to build, a moment to share what we had found, and a video on augmented coding
+patterns to end the day. We also had other team sessions for brainstorming, the show and
+tell, the retro, and a drop-in channel where anyone could jump in at any time to discuss
+things.</p>
+<p>It wasn't a hackathon, where people build projects that have nothing to do with each other.
+Every day moved the whole team one step further, from first contact to working fluently
+together.</p>
+<h2>How I prepared it</h2>
+<p>How did I end up with this structure? I started exploring how to share knowledge in a way
+that really works. <a href="https://www.linkedin.com/in/jacqueline-lee-bb09b1122">Jacqueline</a>, one
+of my great team members, recommended the <a href="https://marianhartman.com/green-path-in-theory">Green
+Path</a>, an approach to change by <a href="https://www.linkedin.com/in/marianhartman/">Marian
+Heather Hartman</a>. From three articles of hers
+(<a href="https://changethatsticks.substack.com/p/thoughtful-tuesday-lego-learning">one</a>,
+<a href="https://changethatsticks.substack.com/p/thoughtful-tuesday-lego-learning-ea2">two</a>,
+<a href="https://changethatsticks.substack.com/p/when-resistance-isnt-the-problem">three</a>) I
+borrowed some ideas for the week:</p>
+<ul>
+<li><strong>Start with a large model of all the pieces:</strong> that was the hook on day 1, meant to
+  inspire. With our team knowledge base repository ready, one simple instruction to the
+  agent had enough context to run the entire flow, from prompt to pull request</li>
+<li><strong>Resistance comes from the setup, not the person:</strong> I kept the setup as simple as
+  possible. There was no friction in trying the hook: everyone had short prompts to run it
+  quickly. I also prepared the environment and a list of automation ideas to pick from, so
+  it was just a matter of playing</li>
+<li><strong>Practice one simple recipe first:</strong> everyone started with the same one, the hook. After
+  that, the skills I had created beforehand gave them more recipes to try</li>
+<li><strong>Explain after practicing:</strong> on day 2 we drew the flows of our roles, to see how what we
+  had tried fits into our work and where new automations could go. The daily video did the
+  same for each day: we all watched 25 minutes of <a href="https://www.youtube.com/watch?v=_LSK2bVf0Lc">a long talk by Lada
+  Kesseler</a> explaining <a href="https://lexler.github.io/augmented-coding-patterns/pattern-catalog/">patterns for working
+  with AI</a>, and it
+  gave us concepts for what we had just experienced</li>
+<li><strong>Nobody flies solo without a control tower:</strong> when people start using a new skill on
+  their own, they need someone to check in with. Every team meeting kept us connected, and
+  so did the drop-in channel</li>
+<li><strong>Be a detective:</strong> once you have some experience, you can ask why something worked or
+  didn't. That was the pitstop on day 3</li>
+<li><strong>Plan, then adapt:</strong> there was a schedule for the entire week, but it changed along the
+  way. For example, the idea was to have a short retro every day. After the first one we
+  were all overwhelmed by the amount of new things, so I canceled the rest and kept only
+  the final one</li>
+</ul>
+<h2>Highlights of each day</h2>
+<h3>Day 1: the hook landed</h3>
+<p>Everyone watched their own pull request appear without writing any code. The "aha" comes
+from doing it yourself.</p>
+<p>That evening, an engineer on call investigated a real issue with the agent. Instead of just
+sharing a markdown file with the investigation, now it had a place. So it went into the
+team's knowledge base and became the template for every investigation after it. Today our
+on call investigation skill follows it, uses other tools, reads the existing context in the
+knowledge base and writes the output straight into the repository.</p>
+<h3>Day 2: a skill everyone can use</h3>
+<p>In the lightning talk, a teammate shared a skill she had built before the week. It
+investigates data quality alerts and spots the false positives, which helps us tune the
+monitors. It was a very good explanation of how to build a skill: deterministic steps where
+possible, and a human in the loop where it's needed. She also adapted it to write its
+reports in the team's knowledge base, so it showed us how to turn a personal skill into one
+for everyone.</p>
+<p>Day 2 also had a session on the flows in each of our roles. We own those flows because we
+live them. For each one we drew a diagram, then marked the steps where an automation could
+help, or where AI tools could make the job easier.</p>
+<h3>Day 3: the pitstop</h3>
+<p>By Day 3 everyone had tried enough to know what wasn't working, so we had planned a one
+hour "pitstop". Four questions, answered in writing first, then discussed as a group:</p>
+<ol>
+<li>Where did the workflow break down?</li>
+<li>What's still faster to do by hand?</li>
+<li>What tools or skills are missing?</li>
+<li>What feels overwhelming or unclear?</li>
+</ol>
+<p>The answers were honest. Some small changes were still faster by hand, some data was more
+trustworthy fetched directly than through an AI tool, and the pace of the week was a lot.
+One engineer wrote: <em>"Sometimes you need to close the computer."</em></p>
+<p>One engineer called it the most engaging session of the week. It gave people permission to
+say they felt overwhelmed or frustrated. Seeing everyone recognize the same problems told
+them they were going in the right direction, and motivated them to keep going. The
+discussion also started conversations that turned into collaboration over the following
+days.</p>
+<h3>Day 4: depth over breadth</h3>
+<p>On day 4 I saw how people were acting on things that came up in the pitstop, and everyone
+started preparing their demo. Apart from that, there were some great meetings where people
+discussed and brainstormed. For example, two engineers paired for an hour, walking through
+what it really took to publish a skill to the team's shared repository: the dead ends, the
+confusing error messages, the things you only find by trying. A third joined halfway and
+steered the conversation to agent security.</p>
+<h3>Day 5: everyone had something real</h3>
+<p>No polished slides; working tools and honest lessons. Some of what we saw:</p>
+<ul>
+<li>A tool that traces table lineage, which helps us plan backfills after incidents</li>
+<li>A skill that summarizes alerts, grouping related incidents across several channels</li>
+<li>A PagerDuty integration that removes a manual lookup from every on-call handover</li>
+<li>Debugging discoveries that unblocked the whole team</li>
+<li>A weekly preparation system that pulls context from five sources into one briefing</li>
+<li>Some of the skills I had added before the week, which colleagues tested and deeply
+  improved: they showed what they had changed and how the skills work now</li>
+</ul>
+<p>Each one solved a problem the team actually had.</p>
+<p>Then we had a team moment to reflect: a retro with three columns, what we liked, what we
+learned and what we longed for. Everyone shared how the process had felt and what they
+wanted to keep. The lists were full of great things, and they showed how much the week had
+meant to the team:</p>
+<blockquote>
+<p><em>"It was the best unhack I had. I learnt a lot and now I feel less scared about adopting AI."</em></p>
+<p><em>"Best week I've had in a long time! Thanks to everyone who knowledge shared and helped
+everyone learn."</em></p>
+</blockquote>
+<h2>What stayed</h2>
+<ul>
+<li>A shared repository for the team's skills, where before our tools lived in personal repos</li>
+<li>The patterns from the videos: we use them in our work, even when we don't remember their
+  names</li>
+<li>Our friction written down as discussion topics and backlog work</li>
+<li>A defined team dynamic for how we use AI in our workflow</li>
+<li>Clear principles on when to use the agent</li>
+</ul>
+<h2>How you could run one</h2>
+<p>After the week I reached out to people I consider AI champions on other teams, based on how
+I had seen them using AI. I shared what we had done, and the conversation went to how they
+could run something similar for their teams. These are the main points of the structure:</p>
+<ol>
+<li><strong>Prepare everything before the week,</strong> so on day 1 people do something instead of
+   listening</li>
+<li><strong>Make each day build on the one before:</strong> jump in, explore, build, own it, show it</li>
+<li><strong>Plan a pitstop to talk about what isn't working.</strong> It was one of the most important
+   meetings of our week: it turned each person's friction into something we could fix
+   together. Writing first, then discussing, gives quieter people the same space</li>
+<li><strong>End with demos and a retro</strong></li>
+</ol>
+<p>You don't need the same person running it every time: a champion on each team can adapt it
+to that team's work.</p>
+<h2>What stayed with me</h2>
+<p>I went into the week thinking it was about AI tools. I came out thinking it was about what
+happens when you give a team the space and the structure to learn something new. It was
+great to see the team's ability to learn together and to say honestly what doesn't work.</p>
+<h2>Thanks</h2>
+<p>Thanks to my team, who took part so proactively and shaped the practices we share now.</p></article><nav class="pager" aria-label="Earlier and later notes"><a class="pager-earlier" href="/posts/how-this-blog-started/"><svg class="pen-arrow" viewBox="0 0 40 20" aria-hidden="true"><path d="M37 11 C 27 9, 15 11, 4 10 M11 3 C 8 6, 6 8, 3 10 C 6 12, 9 15, 12 17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="pager-title">Why I&#x27;m Starting This Blog</span><span class="pager-date"></span></a><a class="pager-later" href="/posts/teaching-friends-to-work-with-agents/"><svg class="pen-arrow" viewBox="0 0 40 20" aria-hidden="true"><path d="M3 10 C 13 11, 25 9, 36 10 M29 3 C 32 6, 34 8, 37 10 C 34 12, 31 15, 28 17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="pager-title">Teaching my non technical friends to work with agents</span><span class="pager-date">Jun 2026</span></a></nav>
+    </main>
+    </div>
+    
+  </body>
+</html>

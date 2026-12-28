@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Muebles modulares open source | Maria Prado</title>
+    <meta name="description" content="Cómo la IA permite que gente de lugares muy distintos del mundo cree en conjunto, y una buena evidencia de que, con pautas claras para los agentes, se puede sin ser experto en GitHub" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="alternate" hreflang="en" href="/posts/open-source-modular-furniture/" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div class="desk">
+<aside class="desk-index" aria-label="Todas las notas"><div class="desk-index-inner"><ul><li><a href="/es/posts/how-this-blog-started/"><span class="desk-date"></span>Por qué empiezo este blog</a></li><li aria-current="page"><a href="/es/posts/open-source-modular-furniture/"><span class="desk-date">oct 2026</span>Muebles modulares open source</a></li><li><a href="/es/posts/preparing-the-multi-agent-talk/"><span class="desk-date">oct 2026</span>Lo que me enseñó hacer un workshop de multiagentes innecesariamente complejo</a></li><li><a href="/es/posts/teaching-friends-to-work-with-agents/"><span class="desk-date">jun 2026</span>Cómo les enseñé a mis amigos no técnicos a trabajar con agentes</a></li><li><a href="/es/posts/unhack-week-ai-onboarding/"><span class="desk-date">abr 2026</span>Notas de la semana en que mi equipo y yo adoptamos la IA juntos</a></li></ul></div></aside>
+    <main class="sheet">
+      <header class="sheet-head">
+        <nav class="menu" aria-label="Principal">
+<a href="/es/" aria-current="page">notas<svg class="pen-circle" viewBox="0 0 120 44" preserveAspectRatio="none" aria-hidden="true"><path d="M18 30 C 4 20, 22 5, 62 4 S 120 10, 114 25 S 72 43, 40 40 S 6 31, 24 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg></a>
+<a href="/es/about/">sobre mí</a>
+<a href="/es/lately/">últimamente</a>
+<span class="menu-gap" aria-hidden="true"></span>
+<a href="https://github.com/mfprado">github</a>
+<a href="https://www.linkedin.com/in/pradomflorencia/">linkedin</a>
+        </nav>
+        <nav class="lang-switch" aria-label="Idioma"><a href="/posts/open-source-modular-furniture/" hreflang="en" lang="en">english</a><a href="#" aria-current="true" lang="es">español<svg class="flag" width="18" height="12" viewBox="0 0 18 12" aria-hidden="true"><rect width="18" height="12" fill="#ffffff"/><rect width="18" height="4" fill="#74acdf"/><rect y="8" width="18" height="4" fill="#74acdf"/><circle cx="9" cy="6" r="1.4" fill="#f6b40e"/><rect x="0.25" y="0.25" width="17.5" height="11.5" fill="none" stroke="#000" stroke-width="0.5"/></svg><svg class="pen-circle" viewBox="0 0 120 44" preserveAspectRatio="none" aria-hidden="true"><path d="M18 30 C 4 20, 22 5, 62 4 S 120 10, 114 25 S 72 43, 40 40 S 6 31, 24 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg></a></nav>
+      </header>
+<div class="title-block"><h1>Muebles modulares open source</h1><svg class="pen-underline" viewBox="0 0 300 14" preserveAspectRatio="none" aria-hidden="true"><path d="M3 9 C 42 5, 86 11, 134 7 S 228 3, 297 8" pathLength="1" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></div><p class="post-subtitle">Cómo la IA permite que gente de lugares muy distintos del mundo cree en conjunto, y una buena evidencia de que, con pautas claras para los agentes, se puede sin ser experto en GitHub</p><p class="post-meta"><span><time datetime="2026-10">oct 2026</time></span><span>side project, furniture, open source</span></p><p class="translation-note">Esta versión fue traducida por IA. El <a href="/posts/open-source-modular-furniture/" hreflang="en">original</a> está en inglés, y todavía no revisé esta traducción.</p><article class="prose"><p><img alt="La estructura de varillas del banco debajo de un cuadro negro, con algunos libros y una lámpara, todavía sin las tablas" src="bench-frame.jpg" /></p>
+<p>Quería un banco muy angosto para el pasillo. Empecé a mirar distintas páginas de diseño para inspirarme, y así llegué a los muebles modulares.</p>
+<p>Una de las marcas más conocidas es USM, y fue mi principal inspiración. Pero cuando me metí de lleno en el tema, descubrí que se puede armar algo parecido con varillas y abrazaderas. Lo divertido de los muebles modulares es que podés definir lo que necesitás y, a partir del mismo modelo, construir cualquier cosa que se adapte a lo que estás buscando. Son solo cálculos.</p>
+<h2>De mi banco a una herramienta</h2>
+<p>Estaba tratando de visualizar en un modelo 3D estos muebles modulares hechos con varillas y abrazaderas. Así terminé construyendo con Claude una web app chiquita. Ponés el largo, la altura, la profundidad y algunos parámetros más, como el peso que tiene que soportar, y te arma el mueble. También te da un PDF, como una versión IKEA de cómo construirlo, con la lista completa de materiales para que salgas a buscar las piezas.</p>
+<p>Para mi propio banco, le pedí a Claude que llenara los carritos en las páginas de los distintos negocios y comparara los números. Después solo hice el pedido, y lo vengo armando en casa, con varillas y abrazaderas. Es básicamente comprarme mi propio Lego personalizado, pero para adultos. Bueno, los Legos también son para adultos, pero este es para muebles de la vida real.</p>
+<p><img alt="Varillas de acero, abrazaderas y bases redondas sobre la mesada de la cocina, al lado de una laptop con el PDF del banco" src="bench-parts.jpg" /></p>
+<p>Después de construir esta web app, pensé que definitivamente podía ser algo open source: un lugar donde la gente no solo use <a href="https://open-source-furniture.github.io/open-source-modular-furniture/">mi herramienta</a> para crear su propio banco o mueble para la tele, sino que también sume otros muebles modulares que esté diseñando.</p>
+<h2>Un segundo mueble</h2>
+<p>Una vez publicado el repositorio, con el sitio en GitHub Pages, me puse a buscar otro mueble que fuera fácil de agregar como segundo. Estaba segura de que había otras ideas de muebles modulares, no solo con varillas. Quizás con aluminio. Así terminé encontrando <a href="https://www.instagram.com/c.plot_/">CPlot</a> en Instagram. Detrás está Palmer Purcell, un diseñador industrial de Filadelfia que hacía poco había subido a su sitio un manual en PDF de cómo construir su escritorio de perfiles. Le pasé a Claude el PDF, más todas las imágenes que encontré, y el escritorio pasó a ser el segundo mueble que podés armar desde el sitio.</p>
+<h2>Open source para gente que no usa GitHub</h2>
+<p>El sitio es <a href="https://github.com/open-source-furniture/open-source-modular-furniture">open source</a>, así que cualquiera puede contribuir. Pero lo más probable es que contribuya gente del diseño industrial, que en general no usa GitHub. Participar en un proyecto open source iba a necesitar alguna explicación.</p>
+<p>Entonces preparé el repositorio para que explicara todo por mí. Tiene instrucciones para cualquier agente: un archivo <code>AGENTS.md</code>, reglas, skills, hooks. Lo mantuve agnóstico, para que se pueda contribuir con Claude, Codex o cualquier otro harness. Con esas instrucciones, el agente sabe que la persona que contribuye no es experta en GitHub: se encarga de todo eso por detrás, y crea el pull request cuando le dicen que está listo. Las skills acompañan a la persona en el proceso y le dejan ver y probar todo en el camino, sin que tenga que pedirlo. También armé una <a href="https://github.com/open-source-furniture/open-source-modular-furniture/blob/main/docs/contributing-guide.pdf">guía paso a paso</a> para principiantes. Iba a fluir, y eso fue lo que pasó.</p>
+<p>Con la herramienta online y el escritorio agregado, le escribí a Palmer por Instagram para contarle lo que había construido. Me contestó el mismo día: le encantaría colaborar. Lo invité a probar el proceso de contribución con un diseño nuevo y a contarme qué le costaba. Dos semanas después de ese primer mensaje, él mismo había sumado un mueble nuevo: una mesa ratona.</p>
+<p><img alt="El mail de Palmer, en inglés: mandó el pull request, el proceso le pareció increíblemente simple con muy poca experiencia programando, y dice que los modelos 3D se ven raros en las instrucciones" src="palmer-email.png" /></p>
+<p>Tenía muy poca experiencia programando, y aun así creó el pull request con éxito.</p>
+<h2>Lo que me demostró</h2>
+<p>Ya lo había visto trabajando con mis colegas, y este proyecto fue una buena evidencia: un repositorio con pautas claras para los agentes permite que la gente colabore sin ser experta en GitHub ni saber programar.</p>
+<p>Hoy, en 2026, creo que GitHub es la mejor herramienta para colaborar en proyectos de software. También es clave para las automatizaciones y herramientas de equipo, que todos los equipos no técnicos están explorando, o van a explorar, a medida que crece la adopción de la IA. Un repositorio permite que un equipo trabaje junto y comparta contexto con los agentes, sin quedar atado a ninguno en particular.</p>
+<p>Por mi experiencia en el trabajo, y por lo que jugué con las herramientas de IA, creo que hoy el mayor valor está en preparar el contexto. El harness y los modelos van a seguir evolucionando, y lo que ya tenés mejora con ellos gratis. Así que concentrate en el contexto que les das a tus agentes: seleccionalo, organizalo, separalo en capas.</p>
+<p>Una de esas capas son las instrucciones, como las skills que guían a un agente por un proceso. En este proyecto, ese proceso era cómo contribuir.</p>
+<h2>Por qué amo este proyecto</h2>
+<p>Me gusta la creatividad, conectar cosas. Soy creativa cuando juego con software, pero el software es abstracto: no es físico, al menos hasta que ves algo en la pantalla. Crear objetos físicos es otro tipo de proceso creativo, y a mí me divierte mucho.</p>
+<p>Más tarde me escribieron por LinkedIn personas que preguntaban por el proyecto. Algunas habían tenido experiencias parecidas y querían colaborar. Una de ellas, de Colombia y con formación en ingeniería, también había partido del trabajo de CPlot, encontró mi repositorio y lo combinó con lo suyo para armar otro configurador. El proyecto ahora tiene su propia <a href="https://github.com/open-source-furniture">organización en GitHub</a>, para que lo sigamos construyendo en conjunto.</p>
+<p>Empecé con un banco angosto para mi pasillo. Terminé colaborando con un diseñador industrial de Filadelfia y alguien de Colombia que viene de la ingeniería. Con la IA, gente de lugares muy distintos del mundo puede unir su creatividad para crear proyectos increíbles.</p></article><nav class="pager" aria-label="Notas anteriores y posteriores"><a class="pager-earlier" href="/es/posts/preparing-the-multi-agent-talk/"><svg class="pen-arrow" viewBox="0 0 40 20" aria-hidden="true"><path d="M37 11 C 27 9, 15 11, 4 10 M11 3 C 8 6, 6 8, 3 10 C 6 12, 9 15, 12 17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="pager-title">Lo que me enseñó hacer un workshop de multiagentes innecesariamente complejo</span><span class="pager-date">oct 2026</span></a><span class="pager-later"></span></nav>
+    </main>
+    </div>
+    
+  </body>
+</html>

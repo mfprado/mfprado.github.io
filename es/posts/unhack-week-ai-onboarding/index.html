@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Notas de la semana en que mi equipo y yo adoptamos la IA juntos | Maria Prado</title>
+    <meta name="description" content="Cómo pasamos, en cinco días, de probar IA cada uno por su lado a una forma de trabajar compartida" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="alternate" hreflang="en" href="/posts/unhack-week-ai-onboarding/" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div class="desk">
+<aside class="desk-index" aria-label="Todas las notas"><div class="desk-index-inner"><ul><li><a href="/es/posts/how-this-blog-started/"><span class="desk-date"></span>Por qué empiezo este blog</a></li><li><a href="/es/posts/open-source-modular-furniture/"><span class="desk-date">oct 2026</span>Muebles modulares open source</a></li><li><a href="/es/posts/preparing-the-multi-agent-talk/"><span class="desk-date">oct 2026</span>Lo que me enseñó hacer un workshop de multiagentes innecesariamente complejo</a></li><li><a href="/es/posts/teaching-friends-to-work-with-agents/"><span class="desk-date">jun 2026</span>Cómo les enseñé a mis amigos no técnicos a trabajar con agentes</a></li><li aria-current="page"><a href="/es/posts/unhack-week-ai-onboarding/"><span class="desk-date">abr 2026</span>Notas de la semana en que mi equipo y yo adoptamos la IA juntos</a></li></ul></div></aside>
+    <main class="sheet">
+      <header class="sheet-head">
+        <nav class="menu" aria-label="Principal">
+<a href="/es/" aria-current="page">notas<svg class="pen-circle" viewBox="0 0 120 44" preserveAspectRatio="none" aria-hidden="true"><path d="M18 30 C 4 20, 22 5, 62 4 S 120 10, 114 25 S 72 43, 40 40 S 6 31, 24 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg></a>
+<a href="/es/about/">sobre mí</a>
+<a href="/es/lately/">últimamente</a>
+<span class="menu-gap" aria-hidden="true"></span>
+<a href="https://github.com/mfprado">github</a>
+<a href="https://www.linkedin.com/in/pradomflorencia/">linkedin</a>
+        </nav>
+        <nav class="lang-switch" aria-label="Idioma"><a href="/posts/unhack-week-ai-onboarding/" hreflang="en" lang="en">english</a><a href="#" aria-current="true" lang="es">español<svg class="flag" width="18" height="12" viewBox="0 0 18 12" aria-hidden="true"><rect width="18" height="12" fill="#ffffff"/><rect width="18" height="4" fill="#74acdf"/><rect y="8" width="18" height="4" fill="#74acdf"/><circle cx="9" cy="6" r="1.4" fill="#f6b40e"/><rect x="0.25" y="0.25" width="17.5" height="11.5" fill="none" stroke="#000" stroke-width="0.5"/></svg><svg class="pen-circle" viewBox="0 0 120 44" preserveAspectRatio="none" aria-hidden="true"><path d="M18 30 C 4 20, 22 5, 62 4 S 120 10, 114 25 S 72 43, 40 40 S 6 31, 24 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg></a></nav>
+      </header>
+<div class="title-block"><h1>Notas de la semana en que mi equipo y yo adoptamos la IA juntos</h1><svg class="pen-underline" viewBox="0 0 300 14" preserveAspectRatio="none" aria-hidden="true"><path d="M3 9 C 42 5, 86 11, 134 7 S 228 3, 297 8" pathLength="1" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></div><p class="post-subtitle">Cómo pasamos, en cinco días, de probar IA cada uno por su lado a una forma de trabajar compartida</p><p class="post-meta"><span><time datetime="2026-04">abr 2026</time></span><span>adoption, agents, teaching</span></p><p class="translation-note">Esta versión fue traducida por IA. El <a href="/posts/unhack-week-ai-onboarding/" hreflang="en">original</a> está en inglés, y todavía no revisé esta traducción.</p><article class="prose"><p>Durante 2025 mi equipo empezó a usar IA en serio en el trabajo de todos los días. Pero cada
+uno jugaba por su cuenta, y necesitábamos una forma de colaborar. De ahí salió la idea de
+esta semana.</p>
+<p>En abril de 2026 armé un programa de cinco días para mi equipo de ingeniería de datos: ocho
+personas explorando workflows con IA para nuestro propio trabajo. Para el viernes, cada
+persona había construido algo real, teníamos un lugar compartido para nuestras herramientas
+que hoy usamos todos los días, y el equipo tenía unos principios que salieron de la semana
+misma.</p>
+<p>Lo que más valoré no fue lo que construimos. Fue ver cómo crecía lo que sabía cada persona
+y, como consecuencia, una vez que estuvimos todos alineados, cómo crecía todavía más el
+cerebro del equipo. Sentí que el equipo creía en la misma visión y adoptaba una forma nueva
+de trabajar. Fuimos compartiendo lo que aprendíamos durante toda la semana. La fricción que
+a solas aísla se volvió algo que resolvíamos entre todos.</p>
+<h2>La semana de un vistazo</h2>
+<ul>
+<li><strong>Día 1, tirarse a la pileta</strong><ul>
+<li>Cada uno corrió el pipeline del agente: de un ticket de nuestro backlog real a un
+  pull request creado y revisado por agentes (este fue el gancho)</li>
+<li>Compartí tres cosas con el equipo: un repositorio para construir nuestro contexto,
+  nuestras automatizaciones y nuestro trabajo de todos los días; un marketplace para
+  encontrar e instalar algunas herramientas; y un sitio web chico con el plan y los
+  recursos de la semana. La gente los empezó a explorar enseguida</li>
+</ul>
+</li>
+<li><strong>Día 2, explorar</strong><ul>
+<li>Cada uno siguió explorando y probando lo que yo había puesto en el repositorio y en
+  el marketplace: primeros ejemplos de skills y otras automatizaciones que podíamos
+  necesitar</li>
+<li>Una charla relámpago sobre un skill para ajustar monitores de datos mostró cómo
+  diseñar uno bueno</li>
+<li>En equipo, usamos diagramas de flujo para charlar cómo trabajamos en cada uno de
+  nuestros roles, como estar de guardia o mantener nuestros productos de datos, y dónde
+  podría ayudar la IA</li>
+</ul>
+</li>
+<li><strong>Día 3, construir</strong><ul>
+<li>Cada uno mejoró esos ejemplos, creó sus propias automatizaciones (skills, hooks,
+  archivos de configuración o lo que fuera), o siguió leyendo y explorando sobre IA,
+  con el envión de los días anteriores</li>
+<li>Después charlamos sobre la fricción de adoptar IA en general: qué todavía no
+  funcionaba como queríamos, qué contexto faltaba, y qué seguía siendo más rápido a
+  mano</li>
+</ul>
+</li>
+<li><strong>Día 4, hacerlo propio</strong><ul>
+<li>Empezamos a actuar sobre lo que salió en la charla de fricción. Eran problemas reales
+  que todos reconocíamos, así que nos importaba resolverlos para los demás, no solo
+  para cada uno</li>
+<li>Cada uno empezó a preparar lo que iba a compartir al día siguiente</li>
+</ul>
+</li>
+<li><strong>Día 5, show &amp; tell</strong><ul>
+<li>Cada uno mostró algo que aprendió o construyó durante la semana, incluso quien nos
+  lidera</li>
+<li>Cerramos con una retro</li>
+</ul>
+</li>
+</ul>
+<p>Cada día tenía algunas sesiones, cada una con una intención: una sesión práctica para
+arrancar el tema del día, tiempo para construir, un momento para compartir lo que habíamos
+encontrado, y un video sobre patrones de programación aumentada para cerrar el día. También
+tuvimos otras sesiones de equipo para tirar ideas, el show &amp; tell, la retro, y un canal
+abierto donde cualquiera podía sumarse en cualquier momento a charlar lo que quisiera.</p>
+<p>No fue una hackathon, donde cada uno arma un proyecto que no tiene nada que ver con el del
+resto. Cada día movía a todo el equipo un paso más, del primer contacto a trabajar con
+fluidez juntos.</p>
+<h2>Cómo la preparé</h2>
+<p>¿Cómo llegué a esta estructura? Empecé a explorar cómo compartir conocimiento de una forma
+que de verdad funcione. <a href="https://www.linkedin.com/in/jacqueline-lee-bb09b1122">Jacqueline</a>,
+una de las grandes personas de mi equipo, me recomendó el <a href="https://marianhartman.com/green-path-in-theory">Green
+Path</a>, un enfoque para el cambio de <a href="https://www.linkedin.com/in/marianhartman/">Marian
+Heather Hartman</a>. De tres de sus artículos
+(<a href="https://changethatsticks.substack.com/p/thoughtful-tuesday-lego-learning">uno</a>,
+<a href="https://changethatsticks.substack.com/p/thoughtful-tuesday-lego-learning-ea2">dos</a>,
+<a href="https://changethatsticks.substack.com/p/when-resistance-isnt-the-problem">tres</a>) tomé
+algunas ideas para la semana:</p>
+<ul>
+<li><strong>Empezar con un modelo grande de todas las piezas:</strong> ese fue el gancho del día 1,
+  pensado para inspirar. Con el repositorio de conocimiento del equipo listo, una
+  instrucción simple al agente tenía contexto suficiente para correr el flujo entero, del
+  prompt al pull request</li>
+<li><strong>La resistencia viene del contexto, no de la persona:</strong> dejé todo lo más simple posible.
+  No había fricción para probar el gancho: había prompts cortos para correrlo rápido.
+  También preparé el entorno y una lista de ideas de automatización para elegir, así que
+  solo era cuestión de jugar</li>
+<li><strong>Primero, practicar una receta simple:</strong> todos arrancamos con la misma, el gancho.
+  Después, los skills que yo había creado antes sumaron más recetas para probar</li>
+<li><strong>Explicar después de practicar:</strong> el día 2 dibujamos los flujos de nuestros roles, para
+  ver cómo lo que habíamos probado entra en nuestro trabajo y dónde podían ir nuevas
+  automatizaciones. El video diario hacía lo mismo con cada día: mirábamos todos juntos 25
+  minutos de <a href="https://www.youtube.com/watch?v=_LSK2bVf0Lc">una charla larga de Lada
+  Kesseler</a> que explica <a href="https://lexler.github.io/augmented-coding-patterns/pattern-catalog/">patrones para
+  trabajar con IA</a>, y
+  eso le ponía conceptos a lo que acabábamos de vivir</li>
+<li><strong>Nadie vuela solo sin torre de control:</strong> cuando alguien empieza a usar algo nuevo por
+  su cuenta, necesita con quién ir consultando. Cada reunión de equipo nos mantenía
+  conectados, y el canal abierto también</li>
+<li><strong>Hacer de detective:</strong> cuando ya tenés algo de experiencia, podés preguntarte por qué
+  algo funcionó o no. Eso fue el pitstop del día 3</li>
+<li><strong>Planear, y después adaptar:</strong> había un cronograma para toda la semana, pero fue
+  cambiando en el camino. Por ejemplo, la idea era tener una retro corta por día. Después
+  de la primera estábamos todos abrumados por la cantidad de cosas nuevas, así que cancelé
+  las demás y dejé solo la del final</li>
+</ul>
+<h2>Lo destacado de cada día</h2>
+<h3>Día 1: el gancho funcionó</h3>
+<p>Cada uno vio aparecer su propio pull request sin escribir código. El "ajá" llega cuando lo
+hacés vos.</p>
+<p>Esa noche, un ingeniero de guardia investigó un problema real con el agente. En vez de
+compartir solo un archivo markdown con la investigación, ahora había un lugar para ella.
+Así que fue a la base de conocimiento del equipo y se convirtió en la plantilla de todas
+las investigaciones siguientes. Hoy nuestro skill de investigación de guardia la sigue, usa
+otras herramientas, lee el contexto que ya está en la base de conocimiento y escribe el
+resultado directo en el repositorio.</p>
+<h3>Día 2: un skill que todos pueden usar</h3>
+<p>En la charla relámpago, una compañera compartió un skill que había armado antes de la
+semana. Investiga alertas de calidad de datos y detecta los falsos positivos, y eso nos
+ayuda a ajustar los monitores. Fue una muy buena explicación de cómo armar un skill: pasos
+determinísticos donde se puede, y una persona en el circuito donde hace falta. También lo
+adaptó para que escriba sus reportes en la base de conocimiento del equipo, así que nos
+mostró cómo convertir un skill personal en uno para todos.</p>
+<p>El día 2 también tuvo una sesión sobre los flujos de cada uno de nuestros roles. Esos
+flujos son nuestros porque los vivimos. Para cada uno dibujamos un diagrama y marcamos los
+pasos donde podía entrar una automatización, o donde las herramientas de IA nos podían
+facilitar el trabajo.</p>
+<h3>Día 3: el pitstop</h3>
+<p>Para el día 3 todos habíamos probado lo suficiente como para saber qué no estaba
+funcionando, así que habíamos planeado un "pitstop" de una hora. Cuatro preguntas,
+respondidas primero por escrito y después charladas en grupo:</p>
+<ol>
+<li>¿Dónde se rompió el flujo?</li>
+<li>¿Qué sigue siendo más rápido a mano?</li>
+<li>¿Qué herramientas o skills faltan?</li>
+<li>¿Qué abruma o no queda claro?</li>
+</ol>
+<p>Las respuestas fueron honestas. Algunos cambios chicos seguían siendo más rápidos a mano,
+algunos datos daban más confianza traídos directo que a través de una herramienta de IA, y
+el ritmo de la semana era mucho. Alguien escribió: <em>"A veces hay que cerrar la compu."</em></p>
+<p>Una persona dijo que fue la sesión más interesante de la semana. Le dio a la gente permiso
+para decir que se sentía abrumada o frustrada. Ver que todos reconocían los mismos
+problemas les mostró que iban por buen camino, y los motivó a seguir. La charla también
+abrió conversaciones que se volvieron colaboración en los días siguientes.</p>
+<h3>Día 4: profundidad antes que amplitud</h3>
+<p>El día 4 vi cómo la gente actuaba sobre lo que había salido en el pitstop, y cada uno
+empezó a preparar su demo. Aparte de eso, hubo muy buenas reuniones donde se charlaron
+cosas y se tiraron ideas. Por ejemplo, dos personas se juntaron una hora a repasar lo que
+de verdad costó publicar un skill en el repositorio compartido del equipo: los callejones
+sin salida, los mensajes de error confusos, lo que solo encontrás probando. Una tercera se
+sumó a la mitad y llevó la charla a la seguridad de los agentes.</p>
+<h3>Día 5: todos tenían algo real</h3>
+<p>Nada de slides prolijas; herramientas que funcionan y aprendizajes honestos. Algo de lo que
+vimos:</p>
+<ul>
+<li>Una herramienta que sigue el linaje de las tablas, que nos ayuda a planear los backfills
+  después de un incidente</li>
+<li>Un skill que resume alertas, agrupando incidentes relacionados de varios canales</li>
+<li>Una integración con PagerDuty que saca una búsqueda manual de cada traspaso de guardia</li>
+<li>Hallazgos de debugging que destrabaron a todo el equipo</li>
+<li>Un sistema de preparación semanal que junta contexto de cinco fuentes en un solo resumen</li>
+<li>Algunos de los skills que yo había agregado antes de la semana, que mis colegas probaron
+  y mejoraron muchísimo: mostraron qué habían cambiado y cómo funcionan ahora</li>
+</ul>
+<p>Cada uno resolvía un problema que el equipo tenía de verdad.</p>
+<p>Después tuvimos un momento de equipo para reflexionar: una retro con tres columnas, lo que
+nos gustó, lo que aprendimos y lo que nos faltó. Cada uno contó cómo había vivido el
+proceso y qué quería conservar. Las listas estaban llenas de cosas lindas, y mostraban
+cuánto había significado la semana para el equipo:</p>
+<blockquote>
+<p><em>"Fue la mejor unhack que tuve. Aprendí un montón y ahora me da menos miedo adoptar IA."</em></p>
+<p><em>"¡La mejor semana que tuve en mucho tiempo! Gracias a todos los que compartieron lo que
+sabían y ayudaron a que todos aprendieran."</em></p>
+</blockquote>
+<h2>Lo que quedó</h2>
+<ul>
+<li>Un repositorio compartido para los skills del equipo, donde antes las herramientas vivían
+  en repos personales</li>
+<li>Los patrones de los videos: los usamos en nuestro trabajo, aunque no nos acordemos de los
+  nombres</li>
+<li>Nuestra fricción escrita como temas de discusión y trabajo para el backlog</li>
+<li>Una dinámica de equipo definida sobre cómo usamos IA en nuestro flujo de trabajo</li>
+<li>Principios claros sobre cuándo usar el agente</li>
+</ul>
+<h2>Cómo podrías armar la tuya</h2>
+<p>Después de la semana les escribí a personas que considero referentes de IA en otros
+equipos, por cómo las veía usarla. Les conté lo que habíamos hecho, y la charla fue para el
+lado de cómo podían armar algo parecido para sus equipos. Estos son los puntos principales
+de la estructura:</p>
+<ol>
+<li><strong>Preparar todo antes de la semana,</strong> para que el día 1 la gente haga algo en vez de
+   escuchar</li>
+<li><strong>Que cada día se apoye en el anterior:</strong> tirarse a la pileta, explorar, construir,
+   hacerlo propio, mostrarlo</li>
+<li><strong>Planear un pitstop para hablar de lo que no está funcionando.</strong> Fue una de las
+   reuniones más importantes de nuestra semana: convirtió la fricción de cada persona en
+   algo que podíamos resolver juntos. Escribir primero y charlar después le da el mismo
+   espacio a la gente más callada</li>
+<li><strong>Cerrar con demos y una retro</strong></li>
+</ol>
+<p>No hace falta que la coordine siempre la misma persona: una persona referente en cada
+equipo la puede adaptar al trabajo de ese equipo.</p>
+<h2>Lo que me quedó</h2>
+<p>Entré a la semana pensando que se trataba de herramientas de IA. Salí pensando que se
+trataba de lo que pasa cuando le das a un equipo el espacio y la estructura para aprender
+algo nuevo. Fue muy lindo ver la capacidad del equipo de aprender junto y de decir con
+honestidad lo que no funciona.</p>
+<h2>Gracias</h2>
+<p>Gracias a mi equipo, que participó con tanta iniciativa y le dio forma a las prácticas que
+hoy compartimos.</p></article><nav class="pager" aria-label="Notas anteriores y posteriores"><a class="pager-earlier" href="/es/posts/how-this-blog-started/"><svg class="pen-arrow" viewBox="0 0 40 20" aria-hidden="true"><path d="M37 11 C 27 9, 15 11, 4 10 M11 3 C 8 6, 6 8, 3 10 C 6 12, 9 15, 12 17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="pager-title">Por qué empiezo este blog</span><span class="pager-date"></span></a><a class="pager-later" href="/es/posts/teaching-friends-to-work-with-agents/"><svg class="pen-arrow" viewBox="0 0 40 20" aria-hidden="true"><path d="M3 10 C 13 11, 25 9, 36 10 M29 3 C 32 6, 34 8, 37 10 C 34 12, 31 15, 28 17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="pager-title">Cómo les enseñé a mis amigos no técnicos a trabajar con agentes</span><span class="pager-date">jun 2026</span></a></nav>
+    </main>
+    </div>
+    
+  </body>
+</html>

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>What Overengineering a Multi-Agent Workshop Taught Me | Maria Prado</title>
+    <meta name="description" content="My experience preparing a multi-agent workshop, and the talk that came after it" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="alternate" hreflang="es" href="/es/posts/preparing-the-multi-agent-talk/" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div class="desk">
+<aside class="desk-index" aria-label="All notes"><div class="desk-index-inner"><ul><li><a href="/posts/how-this-blog-started/"><span class="desk-date"></span>Why I&#x27;m Starting This Blog</a></li><li><a href="/posts/open-source-modular-furniture/"><span class="desk-date">Oct 2026</span>Open source modular furniture</a></li><li aria-current="page"><a href="/posts/preparing-the-multi-agent-talk/"><span class="desk-date">Oct 2026</span>What Overengineering a Multi-Agent Workshop Taught Me</a></li><li><a href="/posts/teaching-friends-to-work-with-agents/"><span class="desk-date">Jun 2026</span>Teaching my non technical friends to work with agents</a></li><li><a href="/posts/unhack-week-ai-onboarding/"><span class="desk-date">Apr 2026</span>Notes from the Week My Team and I Adopted AI Together</a></li></ul></div></aside>
+    <main class="sheet">
+      <header class="sheet-head">
+        <nav class="menu" aria-label="Main">
+<a href="/" aria-current="page">notes<svg class="pen-circle" viewBox="0 0 120 44" preserveAspectRatio="none" aria-hidden="true"><path d="M18 30 C 4 20, 22 5, 62 4 S 120 10, 114 25 S 72 43, 40 40 S 6 31, 24 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg></a>
+<a href="/about/">about</a>
+<a href="/lately/">lately</a>
+<span class="menu-gap" aria-hidden="true"></span>
+<a href="https://github.com/mfprado">github</a>
+<a href="https://www.linkedin.com/in/pradomflorencia/">linkedin</a>
+        </nav>
+        <nav class="lang-switch" aria-label="Language"><a href="#" aria-current="true" lang="en">english<svg class="pen-circle" viewBox="0 0 120 44" preserveAspectRatio="none" aria-hidden="true"><path d="M18 30 C 4 20, 22 5, 62 4 S 120 10, 114 25 S 72 43, 40 40 S 6 31, 24 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg></a><a href="/es/posts/preparing-the-multi-agent-talk/" hreflang="es" lang="es">español<svg class="flag" width="18" height="12" viewBox="0 0 18 12" aria-hidden="true"><rect width="18" height="12" fill="#ffffff"/><rect width="18" height="4" fill="#74acdf"/><rect y="8" width="18" height="4" fill="#74acdf"/><circle cx="9" cy="6" r="1.4" fill="#f6b40e"/><rect x="0.25" y="0.25" width="17.5" height="11.5" fill="none" stroke="#000" stroke-width="0.5"/></svg></a></nav>
+      </header>
+<div class="title-block"><h1>What Overengineering a Multi-Agent Workshop Taught Me</h1><svg class="pen-underline" viewBox="0 0 300 14" preserveAspectRatio="none" aria-hidden="true"><path d="M3 9 C 42 5, 86 11, 134 7 S 228 3, 297 8" pathLength="1" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></div><p class="post-subtitle">My experience preparing a multi-agent workshop, and the talk that came after it</p><p class="post-meta"><span><time datetime="2026-10">Oct 2026</time></span><span>yelp, agents, talks</span></p><article class="prose"><p>In December I gave an online talk at Software Crafters Montréal. You can watch it here:</p>
+<iframe src="https://www.youtube-nocookie.com/embed/9kB1ndwVwqE" title="What Overengineering a Multi-Agent Workshop Taught Me" style="width:100%;aspect-ratio:16/9;border:0" allowfullscreen></iframe>
+
+<h2>How I ended up there</h2>
+<p>It looked like I knew how to work with multi-agent architectures, so I was asked to co-host a workshop on them at a hackathon at Yelp. Preparing it proved otherwise.</p>
+<p>I had been involved in AI adoption across different domains, for technical and non technical people. I was also part of teams building AI products for data teams, like an analytics agent whose users came from different organisations within the company. I kept learning by doing. But to teach, you need clarity on what everything is called and how to explain it in an organised way, and I did not have that yet.</p>
+<p>So I took about two weeks to prepare. I read, watched talks, took notes, until I had a list of the relevant ideas I found, plus what I had experienced in my projects. Having that experience first helped me a lot: I could link what I read and watched directly to something I had lived, so taking it all in was much easier and faster. Then I organised that selection into a story for the workshop.</p>
+<p><img src="notes-on-the-floor.jpg" alt="My notes on the living room floor while preparing the workshop" style="display:block;width:50%;margin:0 auto"></p>
+<p>The audience was not only engineers. There were analysts, product managers, designers and more; people who played with AI a lot, as well as people just starting. We split the session in two: I presented the concepts, then my colleague led a hands on part with a tool we built. It was overengineered: a Mission Control that looked like a Kanban board, where you create a mission, pick its context, choose a loop of agents to run it, set limits to control what can go wrong in agentic loops, then watch every agent work. You could even design your own loops in a loop configurator, or start from a list of loops we had created in advance.</p>
+<p>The tool worked for the roughly 173 people in the audience. Putting a vibe coded app in front of that many people was risky; we had tested it, but you know live demos: whatever can go wrong, will. It didn't, this time 😅</p>
+<p>Still, when I rewatched the workshop, I felt we had done the opposite of my own journey. I had played with the tools first, learned a lot in projects, and only then studied the theory, when I already had lived experience to link each concept to. In the workshop we gave people the theory first, then the tool. I suspect many left without knowing why each feature of that overengineered tool existed.</p>
+<p>So the Montréal talk was my second try, and this time I put the experience closer to the learning. It's no surprise that it works: it is scientifically proven that linking knowledge to lived experience makes learning easier and faster.</p>
+<h2>Skip the race</h2>
+<p>Things move fast. Today everyone feels behind, and it's fair: the amount of content is huge, and it gives everyone anxiety. There is no time to read everything before you start. That is why linking what you learn to what you lived is worth so much in this era of AI. My advice: play with the tools at your own pace and ask how they work. The concepts will be waiting for you, and once you have lived them, putting each one in the right box will be easier.</p>
+<p>If you look at how AI products evolved over the past two years, what we have today is clearly a construction, release on top of release. The big labs launch a version, then the whole industry tries it out, and so do normal people. They find better ways of using it and share what works and what doesn't. Then the labs launch new versions: everything the previous one had, plus real improvements from their engineering teams, plus what the industry and normal people learned by using it. What is different this time is how fast it all goes: probably no other product people use has evolved so quickly.</p></article><nav class="pager" aria-label="Earlier and later notes"><a class="pager-earlier" href="/posts/teaching-friends-to-work-with-agents/"><svg class="pen-arrow" viewBox="0 0 40 20" aria-hidden="true"><path d="M37 11 C 27 9, 15 11, 4 10 M11 3 C 8 6, 6 8, 3 10 C 6 12, 9 15, 12 17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="pager-title">Teaching my non technical friends to work with agents</span><span class="pager-date">Jun 2026</span></a><a class="pager-later" href="/posts/open-source-modular-furniture/"><svg class="pen-arrow" viewBox="0 0 40 20" aria-hidden="true"><path d="M3 10 C 13 11, 25 9, 36 10 M29 3 C 32 6, 34 8, 37 10 C 34 12, 31 15, 28 17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="pager-title">Open source modular furniture</span><span class="pager-date">Oct 2026</span></a></nav>
+    </main>
+    </div>
+    
+  </body>
+</html>

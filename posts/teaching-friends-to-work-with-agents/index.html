@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Teaching my non technical friends to work with agents | Maria Prado</title>
+    <meta name="description" content="What I learned from teaching my friends about AI" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="alternate" hreflang="es" href="/es/posts/teaching-friends-to-work-with-agents/" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div class="desk">
+<aside class="desk-index" aria-label="All notes"><div class="desk-index-inner"><ul><li><a href="/posts/how-this-blog-started/"><span class="desk-date"></span>Why I&#x27;m Starting This Blog</a></li><li><a href="/posts/open-source-modular-furniture/"><span class="desk-date">Oct 2026</span>Open source modular furniture</a></li><li><a href="/posts/preparing-the-multi-agent-talk/"><span class="desk-date">Oct 2026</span>What Overengineering a Multi-Agent Workshop Taught Me</a></li><li aria-current="page"><a href="/posts/teaching-friends-to-work-with-agents/"><span class="desk-date">Jun 2026</span>Teaching my non technical friends to work with agents</a></li><li><a href="/posts/unhack-week-ai-onboarding/"><span class="desk-date">Apr 2026</span>Notes from the Week My Team and I Adopted AI Together</a></li></ul></div></aside>
+    <main class="sheet">
+      <header class="sheet-head">
+        <nav class="menu" aria-label="Main">
+<a href="/" aria-current="page">notes<svg class="pen-circle" viewBox="0 0 120 44" preserveAspectRatio="none" aria-hidden="true"><path d="M18 30 C 4 20, 22 5, 62 4 S 120 10, 114 25 S 72 43, 40 40 S 6 31, 24 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg></a>
+<a href="/about/">about</a>
+<a href="/lately/">lately</a>
+<span class="menu-gap" aria-hidden="true"></span>
+<a href="https://github.com/mfprado">github</a>
+<a href="https://www.linkedin.com/in/pradomflorencia/">linkedin</a>
+        </nav>
+        <nav class="lang-switch" aria-label="Language"><a href="#" aria-current="true" lang="en">english<svg class="pen-circle" viewBox="0 0 120 44" preserveAspectRatio="none" aria-hidden="true"><path d="M18 30 C 4 20, 22 5, 62 4 S 120 10, 114 25 S 72 43, 40 40 S 6 31, 24 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg></a><a href="/es/posts/teaching-friends-to-work-with-agents/" hreflang="es" lang="es">español<svg class="flag" width="18" height="12" viewBox="0 0 18 12" aria-hidden="true"><rect width="18" height="12" fill="#ffffff"/><rect width="18" height="4" fill="#74acdf"/><rect y="8" width="18" height="4" fill="#74acdf"/><circle cx="9" cy="6" r="1.4" fill="#f6b40e"/><rect x="0.25" y="0.25" width="17.5" height="11.5" fill="none" stroke="#000" stroke-width="0.5"/></svg></a></nav>
+      </header>
+<div class="title-block"><h1>Teaching my non technical friends to work with agents</h1><svg class="pen-underline" viewBox="0 0 300 14" preserveAspectRatio="none" aria-hidden="true"><path d="M3 9 C 42 5, 86 11, 134 7 S 228 3, 297 8" pathLength="1" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></div><p class="post-subtitle">What I learned from teaching my friends about AI</p><p class="post-meta"><span><time datetime="2026-06">Jun 2026</time></span><span>agents, teaching, skills</span></p><article class="prose"><h2>Different brains, same learning curve</h2>
+<p>Every brain pictures things differently, yet the way we take in new knowledge can be very
+similar. I saw both this year, while helping people around me learn to work with AI.</p>
+<h2>Who I've been helping</h2>
+<p>Apart from the AI adoption initiatives at work, I've walked this AI learning journey with
+friends and family from very different worlds:</p>
+<ul>
+<li><a href="https://www.linkedin.com/in/alan-soria/">Alan</a>, who founded <a href="https://www.we-are.com.ar/">WeAre</a>, an e-commerce
+  accelerator in Argentina</li>
+<li><a href="https://www.linkedin.com/in/catalina-tewes-6721b4124">Cata</a>, who joined him there after
+  years leading digital commerce at a global sportswear brand</li>
+<li>My brother, <a href="https://www.linkedin.com/in/mariano-prado-b38941171/">Mariano</a>, an industrial
+  engineer starting out in the corporate world</li>
+<li>My cousin, <a href="https://www.linkedin.com/in/mfzelaya/">Fernanda</a>, an architect who leads
+  sustainability strategy for a real estate group in Portugal</li>
+<li><a href="https://www.linkedin.com/in/magdarojas/">Magda</a>, a friend from the finance world</li>
+<li><a href="https://www.linkedin.com/in/nicolassebey/">Nicolas</a>, a software engineer already
+  developing software with AI</li>
+<li>My <a href="https://www.linkedin.com/in/pradomariapaula/">sister</a>, an AI champion on her company's accounts receivable team</li>
+<li>My cousin <a href="https://www.linkedin.com/in/eugenia-zelaya-ferrer">Eugenia</a>, an architect at a big firm in New York</li>
+</ul>
+<p>It usually started the same way: conversations about AI, sharing perspectives, me telling
+them about my projects, and them asking for some guidance on how to use it.</p>
+<h2>Everyone walked the same curve</h2>
+<p>The first time they tried it, they all reacted the same way: a eureka face every time they
+saw what the tool could do. After that, no matter their starting point or how familiar they
+were with tech, the story unfolded in a similar order:</p>
+<ol>
+<li>Long chat sessions they did not want to lose</li>
+<li>Why does it start hallucinating? (Or telling me they yell at the screen when the AI
+   doesn't do what they ask.) What am I doing wrong?</li>
+<li>How can I save what we discussed and share it between sessions?</li>
+<li>Testing MCPs</li>
+<li>Learning about skills</li>
+<li>Where can I save my skills? I don't want to lose them</li>
+<li>How can I share my skills with a colleague?</li>
+<li>How can I schedule a task?</li>
+</ol>
+<p>Along that curve, the joy of learning, of doing real things with AI, grew, and the sense of
+being behind, that anxiety social media gives them, started to fade. Once it was gone,
+creativity took over, with thousands of ideas to automate their tasks.</p>
+<h2>Empty your head, then teach the agent</h2>
+<p>I went through this with each of them in a different way, through different channels. With
+some we had sessions of hours, where I took the time to explain more concepts, and no two
+sessions were the same. But one exercise worked so well that I kept repeating it.</p>
+<p>I started by sharing my journaling skill, <code>/messi</code>, as an example to inspire them, and
+showed them how they could use it in practice. Then I proposed the activity: think about
+their projects and everything else taking up space in their heads, as they already had it
+arranged, and basically vomit all of it into the agent. The goal was a tidy context, with a
+dedicated folder for each part, ready for agents to work in.</p>
+<p><img alt="Two friends working on their laptops at a long wooden table" src="working-with-friends.jpg" /></p>
+<h3>Twenty minutes of brain dump</h3>
+<p>I gave them twenty minutes for it. Some talked it through with Wispr Flow; some started on
+paper, then moved to the chat.</p>
+<p>At the end they asked the agent to draw an ASCII diagram of what they had told it, and
+there it was: their mental structure. It surprised me, and it was funny to see. Every brain
+is different, and you can see what someone's life is about. It reminded me of the challenge
+<a href="https://www.reddit.com/r/CasualUK/comments/174jlof/when_you_visualise_the_days_and_months_in_your/">"how do you picture the months of the year in your
+mind?"</a></p>
+<p>A made-up example, to show what one can look like:</p>
+<pre><code>🧠 one brain: by areas of life
+├── 🌱 personal/
+│   ├── 🎨 art-projects/
+│   └── 🤝 coaching-sessions/
+│       └── 👤 person-1/
+│           ├── 📝 notes/
+│           └── 📌 pending-topics.md
+└── 💼 work/
+    ├── 🚀 projects/
+    │   └── 📁 project-a/
+    │       ├── 🗒️ meeting-notes/
+    │       └── ✅ todos.md
+    └── 👥 hr/
+</code></pre>
+<h3>From folders with AGENTS.md to skills</h3>
+<p>With that structure clear, each folder had its own context, but it also needed a way of
+telling the agent how to work inside it, some extra guidance. That's how
+<code>AGENTS.md</code> came in. I guided them to ask the agent to write them, with a few strategies
+that make the agent's work easier, like keeping an index of what each folder holds. As they described how things in each folder got created,
+the same kind of example kept coming up: processes they repeated again and again. Some of
+those processes became skills. The first one was usually small: not a super skill, just a workflow
+that explained how one particular space in their brain had to be filled. We created it
+together, and that was enough for them to understand how and keep going on their own.</p>
+<h3>Where it all lives</h3>
+<p>For most of them, all of this lives in a GitHub repository. It's still the best option we
+have: everything on their computer and in the cloud, in sync, with version control. The
+catch is that none of them knew how to work with one, so we gave that job to the agent. The
+base repository we created has an <code>AGENTS.md</code> that says the person using it is not
+technical, plus a set of rules: the agent doesn't explain any concept around repositories,
+it syncs with a session start hook, it resolves any conflict, and it always pushes to main.
+Whatever session they open, with any agent, everything stays up to date, without them
+learning GitHub.</p>
+<p>Others were already using Notion and wanted to keep everything there, so we connected them
+to the Notion MCP.</p>
+<p>By the end of that session they had a vision of where all of it was going.</p>
+<h3>What came next</h3>
+<p>We kept in touch after these informal workshops. WhatsApp messages kept arriving: voice
+notes telling me what they did and what they were building, sometimes a question or a
+request for ideas. It was fun to see their progress.</p>
+<p>Now they have the context for any agent organised, so they can just start a new session and
+it works well. Looking at what is coming, they are also better prepared for proactive
+agents and personal assistants: they have a clean, organised structure where agents can work, and where knowledge
+keeps growing in order.</p>
+<h2>Reflections</h2>
+<h3>Small companies, huge opportunities</h3>
+<p>When Cata and Alan visited London we dedicated two mornings to AI: one doing the mental
+structure exercise, the other talking about their company, their vision for it and how they
+imagined its transformation. I work at a big company, where the impact of AI and how it will
+change things is easier for me to anticipate. Seeing a smaller company, with fewer resources
+but huge opportunities to bring AI into its processes, was amazing.</p>
+<p>That second morning we found an analogy with the exercise from the first. A person has a
+mental structure; a company has its organisation, with data flowing between its parts, and
+that also needs a deliberate design, so people working with AI can do better work. With that
+design, the company's vault starts building up as context the AI tools can use as they keep
+improving.</p>
+<p>So there was an urgency: start documenting the company's processes, find where automations
+could fit, and put the data in the right places, both the data those processes need and the
+data they generate all the time, stored where it can be reused later. And for that, they
+needed people using AI, with some basic guidance like the one they had received themselves.</p></article><nav class="pager" aria-label="Earlier and later notes"><a class="pager-earlier" href="/posts/unhack-week-ai-onboarding/"><svg class="pen-arrow" viewBox="0 0 40 20" aria-hidden="true"><path d="M37 11 C 27 9, 15 11, 4 10 M11 3 C 8 6, 6 8, 3 10 C 6 12, 9 15, 12 17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="pager-title">Notes from the Week My Team and I Adopted AI Together</span><span class="pager-date">Apr 2026</span></a><a class="pager-later" href="/posts/preparing-the-multi-agent-talk/"><svg class="pen-arrow" viewBox="0 0 40 20" aria-hidden="true"><path d="M3 10 C 13 11, 25 9, 36 10 M29 3 C 32 6, 34 8, 37 10 C 34 12, 31 15, 28 17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="pager-title">What Overengineering a Multi-Agent Workshop Taught Me</span><span class="pager-date">Oct 2026</span></a></nav>
+    </main>
+    </div>
+    
+  </body>
+</html>
