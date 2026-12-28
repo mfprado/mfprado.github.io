@@ -524,3 +524,56 @@ a:focus-visible {
     stroke-dashoffset: 0;
   }
 }
+
+/* Click an image in a post to see it bigger (zoom.js) */
+.zoom {
+  cursor: zoom-in;
+}
+
+.zoom-viewer {
+  width: 100vw;
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: #fff;
+  cursor: zoom-out;
+}
+
+.zoom-scroll {
+  display: grid;
+  box-sizing: border-box;
+  width: 100%;
+  height: 100%;
+  padding: 56px 16px 16px;
+  overflow: auto;
+}
+
+.zoom-viewer img {
+  max-width: calc(100vw - 32px);
+  max-height: calc(100dvh - 72px);
+  margin: auto;
+}
+
+/* Text in a wide screenshot needs this much width to be readable */
+.zoom-viewer img.wide {
+  width: max(1100px, 100vw - 32px);
+  max-width: none;
+  max-height: none;
+}
+
+.zoom-close {
+  position: absolute;
+  top: 12px;
+  right: 16px;
+  z-index: 1;
+  padding: 8px;
+  border: 0;
+  background: #fff;
+  color: #000;
+  font: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+}
