@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 792" width="1120" height="1584" font-family="IBM Plex Mono, ui-monospace, Menlo, Consolas, monospace">
+<rect width="560" height="792" fill="#fff"/>
+<text x="30" y="34" font-size="18" font-weight="600" text-anchor="start" fill="#000">Walking or running</text>
+<g fill="none" stroke="#000" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M88 104 C86 74,102 60,122 61 C143 62,155 76,153 104 C152 126,138 141,121 141 C103 141,89 126,88 104Z"/>
+<path d="M88 100 C80 66,100 46,123 47 C149 48,162 68,153 101 C150 88,143 80,133 77 C120 84,102 84,95 82 C91 87,89 93,88 100Z" fill="#000"/>
+<path d="M112 140 C113 150,111 156,106 160 C84 166,66 176,61 212 M130 140 C129 150,131 156,136 160 C158 166,176 176,181 212 M106 160 C113 169,129 169,136 160"/>
+<path d="M112 123 C117 129,126 129,131 122"/>
+</g>
+<circle cx="110" cy="104" r="2.8"/><circle cx="133" cy="104" r="2.8"/>
+<path d="M83 103 C78 103,77 113,82 114 L82 129 C82 133,88 133,88 129 L89 107 C89 104,86 103,83 103Z M158 103 C163 103,164 113,159 114 L159 129 C159 133,153 133,153 129 L152 107 C152 104,155 103,158 103Z" fill="#fff" stroke="#000" stroke-width="2" stroke-linejoin="round"/>
+<g fill="none" stroke="#000" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M400 62 C401 53,407 50,415 50 C433 48,457 51,475 49 C484 49,490 54,490 63 C492 105,488 150,491 198 C491 208,485 213,476 213 C456 215,434 211,415 213 C406 213,400 208,400 199 C398 150,402 105,400 62Z"/>
+<path d="M434 60 C441 59,449 61,456 60" stroke-width="5"/>
+<path d="M423 106 C437 104,453 107,468 105 C470 118,467 131,469 143 C454 145,438 142,423 144 C421 131,425 118,423 106Z"/>
+<path d="M446 105 C445 99,447 95,446 90 M423 119 C418 119,416 121,416 125 C416 129,418 131,422 131 M469 119 C474 119,476 121,476 125 C476 129,474 131,469 131"/>
+<path d="M436 134 C442 137,450 137,456 134"/>
+<path d="M431 153 C441 151,452 154,461 152 C463 162,460 172,462 181 C452 183,441 180,431 182 C429 172,433 162,431 153Z M431 160 C425 163,423 168,423 174 M462 160 C468 163,470 168,470 174"/>
+<path d="M434 204 C441 203,449 205,456 204"/>
+</g>
+<circle cx="446" cy="87" r="3.5"/><circle cx="437" cy="121" r="3.4"/><circle cx="455" cy="121" r="3.4"/>
+<text x="121" y="238" font-size="17" font-weight="600" text-anchor="middle" fill="#000">me</text>
+<text x="446" y="238" font-size="17" font-weight="600" text-anchor="middle" fill="#000">my agent</text>
+<path fill="none" stroke="#000" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M202 118 C250 112,322 122,374 117 M365 110 L374 117 L366 126"/>
+<path fill="none" stroke="#000" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M374 146 C322 152,250 142,202 147 M211 139 L202 147 L210 155"/>
+<text x="288" y="104" font-size="15" font-weight="400" text-anchor="middle" fill="#555">I talk</text>
+<text x="288" y="174" font-size="15" font-weight="400" text-anchor="middle" fill="#555">it reads to me</text>
+<g transform="translate(0,90)">
+<path fill="none" stroke="#000" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M280 160 C284 174.0,276 182.0,280 196 M273 187 L280 196 L288 188"/>
+<text x="120" y="228" font-size="17" font-weight="600" text-anchor="middle" fill="#000">1.</text>
+<text x="144" y="228" font-size="17" font-weight="400" text-anchor="start" fill="#000">Brainstorm the idea</text>
+<text x="120" y="274" font-size="17" font-weight="600" text-anchor="middle" fill="#000">2.</text>
+<text x="144" y="274" font-size="17" font-weight="400" text-anchor="start" fill="#000">Give it a structure</text>
+<text x="120" y="320" font-size="17" font-weight="600" text-anchor="middle" fill="#000">3.</text>
+<text x="144" y="320" font-size="17" font-weight="400" text-anchor="start" fill="#000">The agent writes a section</text>
+<text x="120" y="366" font-size="17" font-weight="600" text-anchor="middle" fill="#000">4.</text>
+<text x="144" y="366" font-size="17" font-weight="400" text-anchor="start" fill="#000">It reads it out loud</text>
+<text x="120" y="412" font-size="17" font-weight="600" text-anchor="middle" fill="#000">5.</text>
+<text x="144" y="412" font-size="17" font-weight="400" text-anchor="start" fill="#000">I say what to adjust</text>
+<path fill="none" stroke="#000" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M100 408 C62 404,56 374,58 360 C60 332,72 318,98 317 M88 309 L98 317 L89 326"/>
+<path fill="none" stroke="#000" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M280 434 C284 446.0,276 454.0,280 466 M273 457 L280 466 L288 458"/>
+<path d="M30 482 C200 478,360 486,530 481" fill="none" stroke="#000" stroke-width="1.4" stroke-dasharray="6 7"/>
+<text x="30" y="516" font-size="18" font-weight="600" text-anchor="start" fill="#000">Back home, on my Mac</text>
+<path fill="none" stroke="#000" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M32 539 C105.25 534,180.5 540,244 537 C248 565.6,242 587.8,246 608 C169.75 613,94.5 607,30 611 C27 584.1,33 558.2,32 539Z"/>
+<text x="137" y="568" font-size="17" font-weight="400" text-anchor="middle" fill="#000">I read it all,</text>
+<text x="137" y="592" font-size="17" font-weight="400" text-anchor="middle" fill="#000">leave comments</text>
+<path fill="none" stroke="#000" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M317 539 C390.25 534,465.5 540,529 537 C533 565.6,527 587.8,531 608 C454.75 613,379.5 607,315 611 C312 584.1,318 558.2,317 539Z"/>
+<text x="422" y="568" font-size="17" font-weight="400" text-anchor="middle" fill="#000">the agent</text>
+<text x="422" y="592" font-size="17" font-weight="400" text-anchor="middle" fill="#000">applies them</text>
+<path fill="none" stroke="#000" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M256 564 C272 560,288 567,304 563 M296 556 L304 563 L296 571"/>
+<path fill="none" stroke="#000" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M304 586 C288 590,272 583,256 587 M264 579 L256 587 L264 594"/>
+<path fill="none" stroke="#000" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M280 618 C284 632.0,276 640.0,280 654 M273 645 L280 654 L288 646"/>
+<text x="280" y="682" font-size="19" font-weight="600" text-anchor="middle" fill="#000">Published</text>
+</g>
+</svg>

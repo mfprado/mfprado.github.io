@@ -211,7 +211,8 @@ h1 {
   text-underline-offset: 4px;
 }
 
-.draft-mark {
+.draft-mark,
+.notes-index .draft {
   color: var(--ink-soft);
 }
 
